@@ -34,7 +34,8 @@ I'm a bioengineering graduate student combining domain expertise in biological s
 **Data Science**
 - Exploratory Data Analysis (EDA), feature engineering, outlier handling
 - Descriptive statistics, probability distributions, hypothesis testing (Kruskal-Wallis, Dunn's with Bonferroni correction), confidence intervals
-- Classification, model evaluation (ROC-AUC, Precision-Recall, cross-validation)
+- Classification and regression, model evaluation (ROC-AUC, Precision-Recall, RMSE, MAE, R², cross-validation)
+- Regularization (Ridge, Lasso), log-target transformation, residual diagnostics, feature importance
 
 **Bioengineering & Modeling**
 - Kinetic modeling (Andrews substrate inhibition, Arrhenius temperature correction)
@@ -50,6 +51,7 @@ I'm a bioengineering graduate student combining domain expertise in biological s
 
 | Project | Description | Skills |
 |---|---|---|
+| [Medical Insurance Charges — Regression](./medical-insurance-regression) | Predicts individual insurance charges using Linear Regression, Ridge, Lasso, and Random Forest. Includes log-target transformation, interaction term engineering, residual diagnostics, and feature importance analysis. Best model: Random Forest (R²=0.877, MAE≈$2,086). Key finding: smoking status dominates all other predictors. | scikit-learn, Pandas, NumPy, Matplotlib, Seaborn |
 | [Breast Cancer — Multi-Classifier Comparison](./breast-cancer-classifier-comparison) | Benchmarks 8 classifiers (Logistic Regression, Random Forest, SVM, XGBoost, and more) on the Wisconsin Diagnostic dataset. Includes ROC curves, PR curves, confusion matrices, feature importances, learning curves, and a summary heatmap. | scikit-learn, XGBoost, Matplotlib, Seaborn |
 
 ---
@@ -82,7 +84,7 @@ Key components:
 ```
 Stage 1 ✅  EDA          — Pandas, Matplotlib, Seaborn          (3 projects published)
 Stage 2 ✅  Statistics   — NumPy, SciPy, hypothesis testing      (RNA-Seq statistical analysis)
-Stage 3 🔄  Machine Learning — scikit-learn                     (in progress)
+Stage 3 🔄  Machine Learning — scikit-learn                     (2 projects published, in progress)
 Stage 4 ⏳  Portfolio polish — end-to-end projects, freelancing
 ```
 
